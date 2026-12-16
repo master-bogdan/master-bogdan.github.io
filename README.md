@@ -87,7 +87,7 @@ Certification and project-image sources are recorded in [Asset sources](docs/ass
 
 Run `npm run security:audit` to check production and development dependencies against npm advisories. CI rejects moderate or higher findings. The local `validate` command stays independent of network access. Review maintainer security advisories as well: newly published fixes may reach the advisory database later.
 
-Vite and the Vitest packages use patched, exact versions. The lockfile includes patched Zod, and a scoped override replaces minimatch 10 with `11.0.1` until the linting dependencies accept a patched version themselves. Run the full validation suite when changing or removing that override.
+Vite and the Vitest packages use patched, exact versions. The lockfile includes patched Zod, and a scoped override replaces minimatch 10 with `11.0.10` until the linting dependencies accept a patched version themselves. Run the full validation suite when changing or removing that override.
 
 Prerendering disables Vite's WebSocket listener and adds a Content Security Policy plus `strict-origin-when-cross-origin` referrer policy to every generated HTML page. The script policy allows local JavaScript and automatically hashes the inline boot script; inline styles remain enabled for Material UI and Emotion. Fonts may come from this site or embedded data URLs used by the banners. Images may come from this site or HTTPS sources. Objects, child frames, and form submissions are blocked. These policies apply to production output; the Vite development server retains its normal hot-reload behavior.
 
